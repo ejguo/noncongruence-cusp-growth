@@ -19,19 +19,6 @@ weight.  The vertical axis is logarithmic.
 
 ![Example coefficient-growth plot](examples/plots/index-4_genus-0_4T4-3.1_3.1_2.2-a_weight-6_form-01.png)
 
-## Important interpretation note
-
-The dashed curve is a **Ramanujan-style comparison**, not a theorem or a
-claimed conjectural bound for every object in these plots.  The familiar
-divisor-function bound applies to normalized Hecke eigenforms in the classical
-congruence setting.  The database entries plotted here are reduced-row-echelon
-basis elements for spaces on noncongruence subgroups and need not be normalized
-Hecke eigenforms.  Also, the coefficient index is the exponent of the local
-parameter \(q_N\).
-
-Complex algebraic coefficients are evaluated under the numerical embedding
-recorded by the database, and their complex absolute values are plotted.
-
 ## Included gallery
 
 The included gallery contains 420 PNG examples generated from 70 database
