@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this plotting code, please cite both this repository and the source database paper."
+title: "Noncongruence cusp-form coefficient growth"
+type: software
+authors:
+  - family-names: Guo
+    given-names: Enoch
+repository-code: "https://github.com/ejguo/noncongruence-cusp-growth"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-01
+references:
+  - type: article
+    title: "A Database of Modular Forms on Noncongruence Subgroups"
+    authors:
+      - family-names: Berghaus
+        given-names: David
+      - family-names: Monien
+        given-names: Hartmut
+      - family-names: Radchenko
+        given-names: Danylo
+    year: 2023
+    identifiers:
+      - type: arxiv
+        value: "2301.02135"
